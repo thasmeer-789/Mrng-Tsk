@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Mrng-Tsk": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
